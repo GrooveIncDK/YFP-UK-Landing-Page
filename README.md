@@ -11,7 +11,6 @@ Static site with no build step.
 - `assets/translations.js`: the text in every language
 - `assets/`: images, icons and flags
 - `demo/`: clickable demo of the mobile profile, titled "YFP Uganda" and not indexed by search engines
-- `indexOLD.html`: the previous version, not linked from the site
 
 ## Languages
 
