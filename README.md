@@ -1,6 +1,6 @@
 # YFP-UK-Landing-Page
 
-International and UK landing page for YourFootprint, **www.yourfootprint.uk** (set in `CNAME`). It is the hub: its region tiles link to the CO2e tool of each country.
+International and UK landing page for YourFootprint, **www.yourfootprint.uk** (set in `CNAME`). It is the hub: its region tiles link to the CO2e tool of each country, at `https://<country>.co2e.yourfootprint.uk` (for example `https://dk.co2e.yourfootprint.uk`).
 
 ## Structure
 
